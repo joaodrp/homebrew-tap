@@ -1,25 +1,25 @@
 class Cdctl < Formula
   desc "CLI for the Control D REST API (not the ctrld DNS daemon)"
   homepage "https://github.com/joaodrp/controld-cli"
-  version "0.4.0"
+  version "0.4.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.0/controld-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "f4e838a227b16a6b98fd8cf20d5dd567507411761908d91fb44c6fbe6e47388d"
+      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "2be4f4d29aba6562b0c5cdcb53ecdbf561d35b875ccdef99eecc19259e1a4435"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.0/controld-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "7c9b77761ba129f0d9a136dcd8e622b71361294b4bc4c665a932b95f4184bb67"
+      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "6d219f61ca271c48c43716df312919b08ade8515fd2576acdaa0a3eae3a5b4ea"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.0/controld-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ecb8f722af69095c3b203cb19cf1854adf8d5b0594549bdcf57e89eca03de432"
+      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "dba81ce5b00873c69accca3e95f59c5bde882988a6f868b4144877e2a9629f58"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.0/controld-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "06bb0bc320df554f73d644d4acba759c85763915bc23f71e8490ad67821ce8a8"
+      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6f1d489742c41c14aa149f44e370d1513eaef5455a12fda197a7c3d70d1a9ac2"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
