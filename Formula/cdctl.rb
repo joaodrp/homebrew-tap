@@ -1,40 +1,34 @@
 class Cdctl < Formula
   desc "CLI for the Control D REST API (not the ctrld DNS daemon)"
   homepage "https://github.com/joaodrp/controld-cli"
-  version "0.4.2"
+  version "0.4.3"
   if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2be4f4d29aba6562b0c5cdcb53ecdbf561d35b875ccdef99eecc19259e1a4435"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "6d219f61ca271c48c43716df312919b08ade8515fd2576acdaa0a3eae3a5b4ea"
-    end
+    url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.3/controld-cli-x86_64-apple-darwin.tar.xz"
+    sha256 "9269fd54f0871e8c897665c2ee69e29e370f12f8d22b0b2085fbaf67e7db1562"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "dba81ce5b00873c69accca3e95f59c5bde882988a6f868b4144877e2a9629f58"
+      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.3/controld-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9289603140dfe61b9963b29fa2f7d2aa93ee322881dd3c12123ef50762059fb6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6f1d489742c41c14aa149f44e370d1513eaef5455a12fda197a7c3d70d1a9ac2"
+      url "https://github.com/joaodrp/controld-cli/releases/download/v0.4.3/controld-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "45346c1e7c2e00a7be580eaf84df8f87845933bd5a4d8ba876fc8e7cb54bd7bc"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":               {},
-    "aarch64-unknown-linux-gnu":          {},
+    "aarch64-apple-darwin": {},
+    "aarch64-unknown-linux-gnu": {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static":  {},
-    "x86_64-apple-darwin":                {},
-    "x86_64-pc-windows-gnu":              {},
-    "x86_64-unknown-linux-gnu":           {},
-    "x86_64-unknown-linux-musl-dynamic":  {},
-    "x86_64-unknown-linux-musl-static":   {},
-  }.freeze
+    "aarch64-unknown-linux-musl-static": {},
+    "x86_64-apple-darwin": {},
+    "x86_64-pc-windows-gnu": {},
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
+  }
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
